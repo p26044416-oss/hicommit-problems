@@ -2,8 +2,8 @@
 
 int main() {
   int k;
-  long long Tong_tien_dien;
   scanf("%d", &k);
+  long long Tong_tien_dien;
   if(k<=50){
     Tong_tien_dien = k * 1678;
     printf("%lld", Tong_tien_dien);
