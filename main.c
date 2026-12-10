@@ -1,8 +1,8 @@
 #include <stdio.h>
 
 int main() {
-  float d, tien;
-	scanf("%f", &d);
+  double d, tien;
+	scanf("%lf", &d);
 	if(d<=1){
 		tien = d * 15000;
 	}else if(d<=5){
@@ -10,6 +10,6 @@ int main() {
 	}else{
 		tien = 1 * 15000 + 4 * 13000 + (d-5)*11000;
 	}
-	printf("%f", tien);
+	printf("%d\n", (int)tien);
   return 0;
 }
