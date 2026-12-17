@@ -8,7 +8,7 @@ int main() {
   } else {
     while (i * i <= n) {
       if(n % i == 0) {
-        nguyen to = 0;
+        nguyento = 0;
         break;
       }
       i++;
