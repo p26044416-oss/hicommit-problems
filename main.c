@@ -2,7 +2,7 @@
 
 int main() {
   float dtb;
-  scanf("%.1f", &dtb);
+  scanf("%f", &dtb);
   if(dtb >= 9.0 && dtb <= 10.0){
     printf("A");
   } else if(dtb >= 8.0 && dtb <= 8.9) {
